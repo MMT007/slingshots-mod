@@ -1,0 +1,18 @@
+{
+  "rewards": { "recipes": ["slingshots:slingshot"] },
+  "requirements": [["has_the_recipe", "has_string"]],
+  "criteria": {
+    "has_stick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ {"items": "minecraft:stick"} ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "slingshots:slingshot"
+      }
+    }
+  }
+}
